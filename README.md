@@ -6,6 +6,12 @@
 
 ## 🎬 Tour real do produto
 
+## 🎥 Vídeo narrado (1min)
+
+![video](assets/demo.mp4)
+
+## 🖼️ Tour em GIF
+
 ![Demo](assets/demo-contacerta.gif)
 
 ## Impacto medido
