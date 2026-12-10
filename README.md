@@ -8,7 +8,7 @@
 
 ## 🎥 Vídeo narrado (1min)
 
-![video](assets/demo.mp4)
+https://github.com/user-attachments/assets/baf5ff90-c752-468c-aad8-8b082df73e37
 
 ## 🖼️ Tour em GIF
 
